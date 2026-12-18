@@ -2,7 +2,7 @@
 
 Site web portfolio présentant mon parcours, mes compétences techniques et mes réalisations en **Réseaux & Systèmes**, **Support IT** et **Développement (Java / Python / Web)**.
 
-🔗 **Voir le site en ligne :** https://github.io
+https://github.com/hbbedidar2807-cpu/portfolio
 
 ### Technologies utilisées :
 - **HTML5 & CSS3** (Design responsive Dark Mode, Flexbox & CSS Grid)
