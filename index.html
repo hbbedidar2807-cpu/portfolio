@@ -2,74 +2,243 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Portfolio - Hasnae Bedidar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasnae Bedidar | Portfolio IT & Dev</title>
     <style>
-        /* HNA KAY-BDA L-CSS (S-SBAGHA W D-DÉCOR) */
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f0f4f8;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-        }
-        .carte {
-            background-color: white;
-            padding: 30px;
-            border-radius: 15px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-            text-align: center;
-            max-width: 400px;
-        }
-        .photo-profil {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%; /* Kat-red t-sawira dayra */
-            object-fit: cover;
-	    object-position: top;
-            border: 3px solid #2563eb;
-            margin-bottom: 10px;
-        }
-        h1 {
-            color: #1e3a8a;
-            margin-bottom: 5px;
-        }
-        h3 {
-            color: #64748b;
-            margin-top: 0;
-        }
-        .bouton {
-            display: inline-block;
-            margin-top: 15px;
-            padding: 10px 20px;
-            background-color: #2563eb;
-            color: white;
-            text-decoration: none;
-            border-radius: 8px;
-        }
-        .bouton:hover {
-            background-color: #1d4ed8;
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; scroll-behavior: smooth; }
+        body { background-color: #081b29; color: #ededed; }
+        header { position: fixed; top: 0; left: 0; width: 100%; padding: 20px 10%; background: rgba(8, 27, 41, 0.95); display: flex; justify-content: space-between; align-items: center; z-index: 100; border-bottom: 1px solid #112e42; }
+        .logo { font-size: 24px; color: #ededed; text-decoration: none; font-weight: 700; }
+        .logo span { color: #00abf0; }
+        nav a { font-size: 16px; color: #ededed; text-decoration: none; font-weight: 500; margin-left: 25px; transition: 0.3s; }
+        nav a:hover { color: #00abf0; }
+        .hero { min-height: 100vh; display: flex; align-items: center; justify-content: space-between; padding: 100px 10% 50px; gap: 40px; }
+        .hero-text { max-width: 600px; }
+        .hero-text h3 { font-size: 22px; font-weight: 600; }
+        .hero-text h1 { font-size: 48px; font-weight: 700; margin: 5px 0; }
+        .hero-text h2 { font-size: 26px; font-weight: 700; color: #00abf0; margin-bottom: 15px; }
+        .hero-text p { font-size: 15px; line-height: 1.6; color: #cbd5e1; margin-bottom: 25px; }
+        .hero-img img { width: 300px; height: 300px; border-radius: 50%; object-fit: cover; object-position: top; border: 4px solid #00abf0; box-shadow: 0 0 25px #00abf0; }
+        .btn-box { display: flex; flex-wrap: wrap; gap: 15px; }
+        .btn { display: inline-block; padding: 12px 24px; background: #00abf0; border-radius: 8px; font-size: 15px; color: #081b29; text-decoration: none; font-weight: 700; transition: 0.3s; border: 2px solid #00abf0; cursor: pointer; }
+        .btn:hover { background: transparent; color: #00abf0; }
+        .btn-outline { background: transparent; color: #00abf0; }
+        .btn-outline:hover { background: #00abf0; color: #081b29; }
+        section { padding: 80px 10%; }
+        .heading { text-align: center; font-size: 36px; margin-bottom: 45px; }
+        .heading span { color: #00abf0; }
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+        .skill-card { background: #112e42; padding: 25px; border-radius: 12px; border: 1px solid #1e4966; transition: 0.3s; }
+        .skill-card:hover { border-color: #00abf0; transform: translateY(-5px); }
+        .skill-card h3 { color: #00abf0; margin-bottom: 15px; font-size: 20px; }
+        .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+        .badge { background: #081b29; color: #ededed; padding: 6px 12px; border-radius: 6px; font-size: 13px; border: 1px solid #00abf0; }
+        .parcours-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .box-item { background: #112e42; padding: 20px; border-radius: 10px; border-left: 4px solid #00abf0; margin-bottom: 15px; }
+        .box-item span { color: #00abf0; font-size: 13px; font-weight: bold; }
+        .box-item h4 { font-size: 17px; margin: 5px 0; }
+        .box-item p { font-size: 14px; color: #cbd5e1; line-height: 1.5; }
+        .contact-section { text-align: center; background: #112e42; padding: 60px 10%; }
+        @media (max-width: 768px) {
+            .hero { flex-direction: column-reverse; text-align: center; }
+            .btn-box { justify-content: center; }
+            .hero-img img { width: 220px; height: 220px; }
+            nav { display: none; }
         }
     </style>
 </head>
 <body>
 
-    <!-- HNA KAY-BDA L-HTML (L-MO7TAWA DYAL L-PAGE) -->
-    <div class="carte">
-        <img src="photo.jpg" alt="Hasnae Bedidar" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; object-position: top;">
-        <h1>Hasnae Bedidar</h1>
-        <h3>Technicienne IT Junior | Réseaux & Dev</h3>
-        <p>Diplômée en Infrastructure Digitale et étudiante en Ingénierie des Systèmes Informatiques.</p>
-        <button onclick="afficherSkills()" class="bouton" style="background-color: #10b981; border: none; cursor: pointer;">Mes Compétences</button>
-	<p id="zone-skills" style="font-weight: bold; color: #1e3a8a; margin-top: 10px;"></p>
-	<a href="mailto:hb.bedidar2807@gmail.com" class="bouton">Me Contacter</a>
-    </div>
-<script>
-    function afficherSkills() {
-        document.getElementById("zone-skills").innerHTML = "Linux • Cisco CCNA • Python • Java • SQL";
-    }
-</script>
+    <header>
+        <a href="#" class="logo">Hasnae<span>.IT</span></a>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#competences">Compétences</a>
+            <a href="#projets">Projets</a>
+            <a href="#parcours">Parcours</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="accueil">
+        <div class="hero-text">
+            <h3>Bonjour, je suis</h3>
+            <h1>Hasnae Bedidar</h1>
+            <h2>Technicienne Réseaux, Support IT & Dev</h2>
+            <p>Diplômée en Infrastructure Digitale (Systèmes & Réseaux) et étudiante en Licence d'Ingénierie des Systèmes Informatiques (ISI). Passionnée par l'administration systèmes, le support technique et le développement applicatif.</p>
+            <div class="btn-box">
+                <a href="CV.pdf" target="_blank" class="btn">Mon CV (PDF)</a>
+                <a href="#contact" class="btn btn-outline">Me Contacter</a>
+                <a href="#parcours" class="btn btn-outline">Voir mon Parcours</a>
+            </div>
+        </div>
+        <div class="hero-img">
+            <img src="photo.jpg" alt="Hasnae Bedidar">
+        </div>
+    </section>
+
+    <section id="competences">
+        <h2 class="heading">Mes <span>Compétences</span></h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Réseaux & Systèmes</h3>
+                <div class="badges">
+                    <span class="badge">Cisco CCNA (1-4)</span>
+                    <span class="badge">Administration Linux</span>
+                    <span class="badge">Windows Server</span>
+                    <span class="badge">Câblage RJ45 & Brassage</span>
+                    <span class="badge">TCP/IP & Routage</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>Support IT & Outils</h3>
+                <div class="badges">
+                    <span class="badge">Support N1 / N2</span>
+                    <span class="badge">Diagnostic Incidents</span>
+                    <span class="badge">GLPI & Jira</span>
+                    <span class="badge">AnyDesk</span>
+                    <span class="badge">Git / GitHub</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>Développement & Data</h3>
+                <div class="badges">
+                    <span class="badge">Java / Spring Boot</span>
+                    <span class="badge">Python</span>
+                    <span class="badge">Langage C</span>
+                    <span class="badge">SQL</span>
+                    <span class="badge">HTML / CSS</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>Certifications & Langues</h3>
+                <div class="badges">
+                    <span class="badge">Google Cybersecurity</span>
+                    <span class="badge">Google Data Analytics</span>
+                    <span class="badge">Cisco CCNA 1-4</span>
+                    <span class="badge">English for IT</span>
+                    <span class="badge">Arabe (Natif)</span>
+                    <span class="badge">Français (Courant)</span>
+                    <span class="badge">Anglais (IT)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="projets" style="background-color: #0b2234;">
+        <h2 class="heading">Mes <span>Projets</span></h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <h3>Architecture Réseau Entreprise</h3>
+                <p style="font-size: 14px; color: #cbd5e1; margin-bottom: 15px;">Conception d'un réseau multi-sites : VLAN, routage OSPF, DHCP, DNS et ACLs.</p>
+                <div class="badges">
+                    <span class="badge">Packet Tracer</span>
+                    <span class="badge">GNS3</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>Développement Système en C</h3>
+                <p style="font-size: 14px; color: #cbd5e1; margin-bottom: 15px;">Projets algorithmiques sous Linux (Piscine 1337 & stage UM6P) avec Git.</p>
+                <div class="badges">
+                    <span class="badge">Langage C</span>
+                    <span class="badge">Linux</span>
+                    <span class="badge">Git</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>Microservices Java & Cloud</h3>
+                <p style="font-size: 14px; color: #cbd5e1; margin-bottom: 15px;">Développement d'APIs REST et déploiement Cloud (formation JobInTech).</p>
+                <div class="badges">
+                    <span class="badge">Java</span>
+                    <span class="badge">Spring Boot</span>
+                    <span class="badge">SQL</span>
+                </div>
+            </div>
+            <div class="skill-card">
+                <h3>Site Web Portfolio</h3>
+                <p style="font-size: 14px; color: #cbd5e1; margin-bottom: 15px;">Création et hébergement d'un portfolio responsive déployé sur GitHub Pages.</p>
+                <div class="badges">
+                    <span class="badge">HTML / CSS</span>
+                    <span class="badge">JavaScript</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="parcours">
+        <h2 class="heading">Mon <span>Parcours</span></h2>
+        <div class="parcours-grid">
+            <div>
+                <h3 style="margin-bottom: 20px; color: #00abf0;">Expériences & Stages</h3>
+                <div class="box-item">
+                    <span>05/09/2025 – 08/10/2025</span>
+                    <h4>Stagiaire IT & Développement – UM6P, Rabat</h4>
+                    <p>Support technique sur environnement Linux, diagnostic matériel/logiciel et programmation en C (Git/GitHub, VS Code).</p>
+                </div>
+                <div class="box-item">
+                    <span>11/08/2025 – 11/09/2025</span>
+                    <h4>Stagiaire IT & Développement – École 1337, Rabat</h4>
+                    <p>Support informatique N1, diagnostic d'incidents et réalisation de projets algorithmiques (Piscine 1337).</p>
+                </div>
+                <div class="box-item">
+                    <span>01/04/2025 – 01/05/2025</span>
+                    <h4>Stagiaire Support IT & Digital – Max Team Visual, Oujda</h4>
+                    <p>Assistance informatique, support aux postes de travail et gestion des outils numériques.</p>
+                </div>
+                <div class="box-item">
+                    <span>27/02/2024 – 27/03/2024</span>
+                    <h4>Stagiaire IT & Réseaux – Province de Nador</h4>
+                    <p>Installation de systèmes, câblage RJ45, diagnostic réseau et intervention en salle technique (serveurs, switchs).</p>
+                </div>
+                <div class="box-item">
+                    <span>02/03/2022 – 01/04/2022</span>
+                    <h4>Stagiaire Technicienne IT – CCIS, Nador</h4>
+                    <p>Support technique sur site, assistance aux utilisateurs et tâches administratives IT.</p>
+                </div>
+            </div>
+
+            <div>
+                <h3 style="margin-bottom: 20px; color: #00abf0;">Formation & Diplômes</h3>
+                <div class="box-item">
+                    <span>2026 – En cours</span>
+                    <h4>Licence en Ingénierie des Systèmes Informatiques (ISI)</h4>
+                    <p>SUPMTI Rabat</p>
+                </div>
+                <div class="box-item">
+                    <span>2025 – 2026</span>
+                    <h4>Formation JobInTech – Architecture Logicielle, Java & Cloud</h4>
+                    <p>ENSAM, Meknès</p>
+                </div>
+                <div class="box-item">
+                    <span>2023 – 2026</span>
+                    <h4>Licence en Études Françaises</h4>
+                    <p>FLLA, Nador</p>
+                </div>
+                <div class="box-item">
+                    <span>2022 – 2024</span>
+                    <h4>Technicienne Spécialisée en Infrastructure Digitale</h4>
+                    <p>Option Systèmes & Réseaux – OFPPT, Nador</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="contact-section" id="contact">
+        <h2 class="heading">Me <span>Contacter</span></h2>
+        <p style="color: #cbd5e1; margin-bottom: 25px;">Disponible pour des opportunités en Support IT, Administration Réseaux ou Développement Junior.</p>
+        <div class="btn-box" style="justify-content: center;">
+            <a href="https://wa.me" target="_blank" class="btn" style="background: #16a34a; border-color: #16a34a; color: white;">WhatsApp Direct</a>
+            <button onclick="copierEmail()" class="btn">Copier mon Email</button>
+            <a href="https://www.linkedin.com/in/hasnae-bedidar-3650b0229" target="_blank" class="btn btn-outline">Mon LinkedIn</a>
+        </div>
+        <p id="message-copie" style="color: #00abf0; font-weight: bold; margin-top: 15px;"></p>
+    </footer>
+
+    <script>
+        function copierEmail() {
+            navigator.clipboard.writeText("hb.bedidar2807@gmail.com");
+            document.getElementById("message-copie").innerHTML = "✓ Email copié : hb.bedidar2807@gmail.com";
+        }
+    </script>
 
 </body>
 </html>
