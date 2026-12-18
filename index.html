@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio - Hasnae Bedidar</title>
+    <style>
+        /* HNA KAY-BDA L-CSS (S-SBAGHA W D-DÉCOR) */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .carte {
+            background-color: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 400px;
+        }
+        .photo-profil {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%; /* Kat-red t-sawira dayra */
+            object-fit: cover;
+	    object-position: top;
+            border: 3px solid #2563eb;
+            margin-bottom: 10px;
+        }
+        h1 {
+            color: #1e3a8a;
+            margin-bottom: 5px;
+        }
+        h3 {
+            color: #64748b;
+            margin-top: 0;
+        }
+        .bouton {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+        .bouton:hover {
+            background-color: #1d4ed8;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HNA KAY-BDA L-HTML (L-MO7TAWA DYAL L-PAGE) -->
+    <div class="carte">
+        <img src="photo.jpg" alt="Hasnae Bedidar" style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; object-position: top;">
+        <h1>Hasnae Bedidar</h1>
+        <h3>Technicienne IT Junior | Réseaux & Dev</h3>
+        <p>Diplômée en Infrastructure Digitale et étudiante en Ingénierie des Systèmes Informatiques.</p>
+        <button onclick="afficherSkills()" class="bouton" style="background-color: #10b981; border: none; cursor: pointer;">Mes Compétences</button>
+	<p id="zone-skills" style="font-weight: bold; color: #1e3a8a; margin-top: 10px;"></p>
+	<a href="mailto:hb.bedidar2807@gmail.com" class="bouton">Me Contacter</a>
+    </div>
+<script>
+    function afficherSkills() {
+        document.getElementById("zone-skills").innerHTML = "Linux • Cisco CCNA • Python • Java • SQL";
+    }
+</script>
+
+</body>
+</html>
